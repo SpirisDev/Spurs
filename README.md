@@ -1,58 +1,54 @@
 # Spurs Math Framework
 
-<p align="center">
-  <strong>A lightweight, zero-dependency mathematical toolbox for Python.</strong><br>
-  Arithmetic · Number theory · Geometry · Statistics · Units · Trigonometry · Constants
-</p>
+## What it is
 
-Spurs collects useful mathematical operations behind a small, consistent API. It is designed as an approachable general-purpose toolbox—not a replacement for highly optimized numerical packages such as NumPy or SciPy.
+**Spurs** is a general-purpose mathematical framework meant to be used like a _swiss army knife_. It is slower than raw python or optimized frameworks like _Numpy_ on operations it supports, but it's sheer amount of operations should be making up for that limit.
 
-## Quick start
-
-Install from a local checkout:
-
-```bash
-python -m pip install -e .
-```
-
-Then use the framework:
-
-```python
-from spurs import GeneralBasic, Length, Trigonometry, BasicStatistics
-
-maths = GeneralBasic()
-print(maths.prime_factors(360))       # [2, 2, 2, 3, 3, 5]
-print(Length().convert("km", "m", 2.5))  # 2500.0
-print(Trigonometry().sin(30, deg=True))
-print(BasicStatistics().mean([2, 4, 6]))  # 4.0
-```
-
-## Modules
-
-| Module | Includes |
-|---|---|
-| `algebra` | Logarithms and algebraic utilities |
-| `basics` | Arithmetic, number theory, combinatorics, sequences |
-| `array` | Element-wise list operations |
-| `constants` | Mathematical, physical, and astronomical constants |
-| `conversion` | Length, mass, time, area, volume, temperature, and more |
-| `geometry` | Shape properties and coordinate calculations |
-| `helpers` | Simple numerical checks |
-| `statistics` | Central tendency and dispersion |
-| `trig` | Trigonometric, inverse, and hyperbolic functions |
-
-See [API.md](API.md) for the current API reference and [CHANGELOG.md](CHANGELOG.md) for release history.
-
-## Development
-
-Run the test suite from the repository root:
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-Spurs uses only the Python standard library. Contributions and bug reports are welcome.
+---
 
 ## Background
 
-Spurs is the next generation of Clawpy, the author's first mathematical framework. It was developed by hand as a learning and engineering project.
+**Spurs** is the next generation of [Clawpy](https://pypi.org/project/clawpy/), which was my first framework. Due to it's success, I decided to retry it by hand. If you couldn't tell, Clawpy was made using AI, so I made Spurs by hand to learn Python even deeper and to redeem myself. If you still want to use Clawpy, feel free!
+
+---
+
+## API
+
+Spurs provides a collection of mathematical tools designed to make working with mathematics in Python a little less tedious - and hopefully a little more enjoyable.
+
+Whether you're dealing with logarithms, number theory, geometry, statistics, unit conversions, or trigonometry, Spurs aims to keep things organised and accessible.
+
+The API is divided into several modules, each focusing on a particular area of mathematics.
+
+### Modules
+
+| Module       | Description                                                                   |
+| ------------ | ----------------------------------------------------------------------------- |
+| `algebra`    | Logarithmic operations and related algebraic utilities.                       |
+| `basics`     | Arithmetic, number theory, prime factorisation, combinatorics, and sequences. |
+| `constants`  | Mathematical, physical, and astronomical constants.                           |
+| `conversion` | Unit conversions across several measurement categories.                       |
+| `geometry`   | Geometrical calculations and coordinate utilities.                            |
+| `helpers`    | Small utility functions for common mathematical checks.                       |
+| `statistics` | Descriptive statistics and measures of dispersion.                            |
+| `trig`       | Trigonometric, inverse trigonometric, and hyperbolic functions.               |
+
+### Getting started
+
+You don't need to import the entire mathematical universe just to calculate a logarithm.
+
+Import the classes you need:
+
+```py
+from spurs import Logarithms, GeneralBasic, Trigonometry
+
+log = Logarithms()
+maths = GeneralBasic()
+trig = Trigonometry()
+```
+
+And you're ready to go!
+
+check [API.md](API.md) for the full functions list and APIs...
+
+---
